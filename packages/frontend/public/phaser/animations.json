@@ -1,0 +1,129 @@
+{
+    "anims": [
+        {
+            "key": "idleFox",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "CubicFox",
+                    "frame": 0,
+                    "duration": 300,
+                    "keyframe": false
+                },
+                {
+                    "key": "CubicFox",
+                    "frame": 2,
+                    "duration": 300,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "walkFox",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "CubicFox",
+                    "frame": 0,
+                    "duration": 300,
+                    "keyframe": false
+                },
+                {
+                    "key": "CubicFox",
+                    "frame": 1,
+                    "duration": 300,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "jumpFox",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "CubicFox",
+                    "frame": 1,
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "crouchFox",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "CubicFox",
+                    "frame": 2,
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "hitFox",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "CubicFox",
+                    "frame": 3,
+                    "duration": 0,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        },
+        {
+            "key": "idleTurtle",
+            "type": "frame",
+            "frames": [
+                {
+                    "key": "CubicTurtle",
+                    "frame": 0,
+                    "duration": 300,
+                    "keyframe": false
+                },
+                {
+                    "key": "CubicTurtle",
+                    "frame": 2,
+                    "duration": 300,
+                    "keyframe": false
+                }
+            ],
+            "frameRate": 24,
+            "skipMissedFrames": true,
+            "repeat": -1,
+            "randomFrame": false
+        }
+    ],
+    "globalTimeScale": 1,
+    "meta": {
+        "app": "Phaser Editor 2D v3",
+        "contentType": "Phaser v3 Animations"
+    },
+    "settings": {
+        "sourceLang": "TYPE_SCRIPT",
+        "esModule": false,
+        "generateCode": false,
+        "outputFolder": "memegame/src"
+    }
+}

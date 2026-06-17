@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <title>Vite + React + TS</title>
+    <style>
+      /* Simple CSS for a loading spinner */
+      .loading-spinner {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        font-size: 24px;
+        color: #555;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <!-- Loading spinner -->
+      <div class="loading-spinner" id="loading-spinner">Loading...</div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      // Wait for the React app to load and then hide the loading spinner
+      window.addEventListener("load", function () {
+        const loadingSpinner = document.getElementById("loading-spinner");
+        if (loadingSpinner) {
+          loadingSpinner.style.display = "none";
+        }
+      });
+    </script>
+  </body>
+</html>

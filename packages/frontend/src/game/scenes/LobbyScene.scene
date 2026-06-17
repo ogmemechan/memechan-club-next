@@ -1,0 +1,278 @@
+{
+    "id": "fe9dec0b-9530-4ff6-a5a1-14fb1c57bb41",
+    "sceneType": "SCENE",
+    "settings": {
+        "exportClass": true,
+        "preloadPackFiles": [],
+        "createMethodName": "editorCreate",
+        "sceneKey": "Lobby",
+        "compilerOutputLanguage": "TYPE_SCRIPT",
+        "borderWidth": 430,
+        "borderHeight": 932
+    },
+    "displayList": [
+        {
+            "type": "Image",
+            "id": "764e6da9-7128-4434-ab56-2b32d3e876df",
+            "label": "map",
+            "texture": {
+                "key": "map"
+            },
+            "x": 215,
+            "y": 466,
+            "scaleX": 0.5,
+            "scaleY": 0.5
+        },
+        {
+            "type": "Container",
+            "id": "0f29b394-b26b-44a8-b7d3-c9096396383e",
+            "label": "fightContainer",
+            "x": 200,
+            "y": 252,
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "54da854b-d5a2-49d7-b43d-373a5d4346b2",
+                    "label": "dungeonButton",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "dungeon"
+                    },
+                    "scaleX": 0.05,
+                    "scaleY": 0.05
+                },
+                {
+                    "type": "Text",
+                    "id": "848523c7-82be-42b3-9af3-8192d00a27b4",
+                    "label": "fightText",
+                    "x": -27,
+                    "y": 20,
+                    "text": "dungen!",
+                    "fontFamily": "NEC",
+                    "color": "#4b0000ff",
+                    "stroke": "#ffa4a4e6",
+                    "strokeThickness": 2
+                }
+            ]
+        },
+        {
+            "type": "Container",
+            "id": "13809cf7-03c2-4412-bc35-914461e3128a",
+            "label": "gachaContainer",
+            "x": 76,
+            "y": 351,
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "a8bf53de-f892-495e-9228-1f3b83880bb6",
+                    "label": "treeButton",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "tree_logo"
+                    },
+                    "scaleX": 0.2,
+                    "scaleY": 0.2
+                },
+                {
+                    "type": "Text",
+                    "id": "8d5dddb6-9663-4b03-a440-020e08bfd02f",
+                    "label": "gachaText",
+                    "x": -17,
+                    "y": 19,
+                    "text": "tree",
+                    "fontFamily": "NEC",
+                    "color": "#4b0000ff",
+                    "stroke": "#ffa4a4e6",
+                    "strokeThickness": 2
+                }
+            ]
+        },
+        {
+            "type": "Container",
+            "id": "deb8804e-086c-4277-b993-23cae593115a",
+            "label": "appleContainer",
+            "x": 21,
+            "y": 324,
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "e04fe83e-20aa-4bee-a1c2-06505ddfb973",
+                    "label": "apple",
+                    "texture": {
+                        "key": "apple"
+                    },
+                    "x": 330,
+                    "y": -195,
+                    "scaleX": 0.15,
+                    "scaleY": 0.15
+                },
+                {
+                    "type": "Text",
+                    "id": "9a944c63-e461-4536-9f99-d90989afb7e2",
+                    "label": "appleCounter",
+                    "scope": "CLASS",
+                    "x": 221,
+                    "y": -221,
+                    "text": "00",
+                    "fontFamily": "NEC",
+                    "fontSize": "64px"
+                }
+            ]
+        },
+        {
+            "type": "Container",
+            "id": "ee5efa27-88ed-4e84-bff0-a6de09d4f9f8",
+            "label": "casinoContainer",
+            "x": 320,
+            "y": 356,
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "9a88e366-69c6-4250-be32-572593b70ca7",
+                    "label": "casinoButton",
+                    "scope": "CLASS",
+                    "texture": {
+                        "key": "casino_icon"
+                    },
+                    "scaleX": 0.2,
+                    "scaleY": 0.2
+                },
+                {
+                    "type": "Text",
+                    "id": "e2f30245-dd06-400e-baa8-31ea667791d1",
+                    "label": "casinoText",
+                    "x": -42,
+                    "y": 18,
+                    "text": "  casino\n[disabled]",
+                    "fontFamily": "NEC",
+                    "color": "#4b0000ff",
+                    "stroke": "#ffa4a4e6",
+                    "strokeThickness": 2
+                }
+            ]
+        },
+        {
+            "type": "Container",
+            "id": "a22bec1c-6faf-409f-8ae4-c26466b9556b",
+            "label": "herbsContainer",
+            "x": 17,
+            "y": 398,
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "83bb0869-e572-4a7e-8f21-1a96bec55277",
+                    "label": "herb",
+                    "texture": {
+                        "key": "herb"
+                    },
+                    "x": 330,
+                    "y": -195,
+                    "scaleX": 3,
+                    "scaleY": 3
+                },
+                {
+                    "type": "Text",
+                    "id": "bf681015-10f7-4abd-93a2-185290e5152f",
+                    "label": "herbCounter",
+                    "scope": "CLASS",
+                    "x": 221,
+                    "y": -221,
+                    "text": "00",
+                    "fontFamily": "NEC",
+                    "fontSize": "64px"
+                }
+            ]
+        },
+        {
+            "type": "Container",
+            "id": "17517e57-3d72-4dbd-8a8b-8504ef46c7eb",
+            "label": "shadowContainer",
+            "x": -163,
+            "y": 352,
+            "list": [
+                {
+                    "type": "Image",
+                    "id": "941d80cc-25f7-4090-b482-4315d02f1cef",
+                    "label": "shadow",
+                    "texture": {
+                        "key": "shadow"
+                    },
+                    "x": 330,
+                    "y": -195,
+                    "scaleX": 1.7,
+                    "scaleY": 1.7,
+                    "tintTopLeft": "#fff",
+                    "tintTopRight": "#fff",
+                    "tintBottomLeft": "#fff",
+                    "tintBottomRight": "#fff"
+                },
+                {
+                    "type": "Text",
+                    "id": "0504a9bd-9e26-4103-8f45-65e3bd62b5dc",
+                    "label": "shadowCounter",
+                    "scope": "CLASS",
+                    "x": 221,
+                    "y": -221,
+                    "text": "00",
+                    "fontFamily": "NEC",
+                    "fontSize": "64px"
+                }
+            ]
+        },
+        {
+            "type": "Text",
+            "id": "2f2ac0ad-7898-4873-aafb-b1ab022f7e71",
+            "label": "xpText",
+            "scope": "CLASS",
+            "x": 104,
+            "y": 427,
+            "text": "00",
+            "fontFamily": "NEC",
+            "fontSize": "64px"
+        },
+        {
+            "type": "Text",
+            "id": "858191fc-cd5d-4e10-a494-368eeccf6cbe",
+            "label": "xpTextNeat",
+            "x": 4,
+            "y": 423,
+            "text": "xp:",
+            "fontFamily": "NEC",
+            "fontSize": "64px"
+        }
+    ],
+    "plainObjects": [
+        {
+            "id": "206a1fa1-a430-4d2f-9807-695cb6990d09",
+            "type": "Tilemap",
+            "label": "house",
+            "scope": "LOCAL",
+            "key": "house",
+            "tilesets": [
+                {
+                    "name": "house_image",
+                    "imageKey": "house_image"
+                }
+            ]
+        },
+        {
+            "id": "52df10af-d191-4d39-bb8c-057e3c7f0ec8",
+            "type": "Tilemap",
+            "label": "house_1",
+            "scope": "LOCAL",
+            "key": "house",
+            "tilesets": [
+                {
+                    "name": "house_image",
+                    "imageKey": "house_image"
+                }
+            ]
+        }
+    ],
+    "meta": {
+        "app": "Phaser Editor 2D - Scene Editor",
+        "url": "https://phasereditor2d.com",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    }
+}

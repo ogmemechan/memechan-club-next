@@ -1,0 +1,628 @@
+{
+    "section1": {
+        "files": [
+            {
+                "url": "phaser/animations.json",
+                "type": "animation",
+                "key": "animations"
+            },
+            {
+                "url": "phaser/items/apple.png",
+                "type": "image",
+                "key": "apple"
+            },
+            {
+                "url": "phaser/beach/beach_map.json",
+                "type": "tilemapTiledJSON",
+                "key": "beach_map"
+            },
+            {
+                "url": "phaser/beach/beach_tileset.png",
+                "type": "image",
+                "key": "beach_tileset"
+            },
+            {
+                "url": "phaser/boss.png",
+                "type": "image",
+                "key": "boss"
+            },
+            {
+                "url": "phaser/card_table.png",
+                "type": "image",
+                "key": "card_table"
+            },
+            {
+                "url": "phaser/casino_icon.png",
+                "type": "image",
+                "key": "casino_icon"
+            },
+            {
+                "url": "assets/cubics/outline/CubicAraraAzul.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicAraraAzul"
+            },
+            {
+                "url": "assets/cubics/outline/CubicBat.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicBat"
+            },
+            {
+                "url": "assets/cubics/outline/CubicBull.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicBull"
+            },
+            {
+                "url": "assets/cubics/outline/CubicBunny.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicBunny"
+            },
+            {
+                "url": "assets/cubics/outline/CubicCat.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicCat"
+            },
+            {
+                "url": "assets/cubics/outline/CubicChameleon.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicChameleon"
+            },
+            {
+                "url": "assets/cubics/outline/CubicChicken.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicChicken"
+            },
+            {
+                "url": "assets/cubics/outline/CubicCow.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicCow"
+            },
+            {
+                "url": "assets/cubics/outline/CubicDolphin.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicDolphin"
+            },
+            {
+                "url": "assets/cubics/outline/CubicDuck.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicDuck"
+            },
+            {
+                "url": "assets/cubics/outline/CubicElephant.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicElephant"
+            },
+            {
+                "url": "assets/cubics/outline/CubicFish.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicFish"
+            },
+            {
+                "url": "assets/cubics/outline/CubicFlamingo.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicFlamingo"
+            },
+            {
+                "url": "assets/cubics/outline/CubicFox.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicFox"
+            },
+            {
+                "url": "assets/cubics/outline/CubicFrog.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicFrog"
+            },
+            {
+                "url": "assets/cubics/outline/CubicGiraffe.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicGiraffe"
+            },
+            {
+                "url": "assets/cubics/outline/CubicGrizzly.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicGrizzly"
+            },
+            {
+                "url": "assets/cubics/outline/CubicHorse.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicHorse"
+            },
+            {
+                "url": "assets/cubics/outline/CubicJaguatirica.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicJaguatirica"
+            },
+            {
+                "url": "assets/cubics/outline/CubicLion.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicLion"
+            },
+            {
+                "url": "assets/cubics/outline/CubicLoboGuara.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicLoboGuara"
+            },
+            {
+                "url": "assets/cubics/outline/CubicMicoLeaoDourado.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicMicoLeaoDourado"
+            },
+            {
+                "url": "assets/cubics/outline/CubicMonkey.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicMonkey"
+            },
+            {
+                "url": "assets/cubics/outline/CubicMoose.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicMoose"
+            },
+            {
+                "url": "assets/cubics/outline/CubicOwl.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicOwl"
+            },
+            {
+                "url": "assets/cubics/outline/CubicPanda.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicPanda"
+            },
+            {
+                "url": "assets/cubics/outline/CubicPenguin.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicPenguin"
+            },
+            {
+                "url": "assets/cubics/outline/CubicPig.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicPig"
+            },
+            {
+                "url": "assets/cubics/outline/CubicPolar.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicPolar"
+            },
+            {
+                "url": "assets/cubics/outline/CubicRacoon.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicRacoon"
+            },
+            {
+                "url": "assets/cubics/outline/CubicRat.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicRat"
+            },
+            {
+                "url": "assets/cubics/outline/CubicRhino.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicRhino"
+            },
+            {
+                "url": "assets/cubics/outline/CubicSheep.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicSheep"
+            },
+            {
+                "url": "assets/cubics/outline/CubicShiba.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicShiba"
+            },
+            {
+                "url": "assets/cubics/outline/CubicSnake.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicSnake"
+            },
+            {
+                "url": "assets/cubics/outline/CubicToucan.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicToucan"
+            },
+            {
+                "url": "assets/cubics/outline/CubicTurtle.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicTurtle"
+            },
+            {
+                "url": "assets/cubics/outline/CubicUnicorn.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicUnicorn"
+            },
+            {
+                "url": "assets/cubics/outline/CubicWolf.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicWolf"
+            },
+            {
+                "url": "assets/cubics/outline/CubicZebra.png",
+                "frameConfig": {
+                    "frameWidth": 21,
+                    "frameHeight": 16,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "CubicZebra"
+            },
+            {
+                "url": "phaser/door.png",
+                "type": "image",
+                "key": "door"
+            },
+            {
+                "url": "phaser/dungeon.png",
+                "type": "image",
+                "key": "dungeon"
+            },
+            {
+                "url": "phaser/items/herb.png",
+                "type": "image",
+                "key": "herb"
+            },
+            {
+                "url": "phaser/house/house.json",
+                "type": "tilemapTiledJSON",
+                "key": "house"
+            },
+            {
+                "url": "phaser/house/house.png",
+                "type": "image",
+                "key": "house_image"
+            },
+            {
+                "url": "phaser/map.webp",
+                "type": "image",
+                "key": "map"
+            },
+            {
+                "url": "assets/asset1.png",
+                "type": "image",
+                "key": "pfp_example"
+            },
+            {
+                "url": "phaser/roulette.png",
+                "type": "image",
+                "key": "roulette"
+            },
+            {
+                "url": "phaser/items/shadow.png",
+                "type": "image",
+                "key": "shadow"
+            },
+            {
+                "url": "phaser/slot_machine.png",
+                "type": "image",
+                "key": "slot_machine"
+            },
+            {
+                "url": "phaser/tree.png",
+                "type": "image",
+                "key": "tree"
+            },
+            {
+                "url": "phaser/tree_logo.png",
+                "type": "image",
+                "key": "tree_logo"
+            }
+        ]
+    },
+    "meta": {
+        "app": "Phaser Editor 2D - Asset Pack Editor",
+        "contentType": "phasereditor2d.pack.core.AssetContentType",
+        "url": "https://phasereditor2d.com",
+        "version": 2,
+        "showAllFilesInBlocks": false
+    }
+}
